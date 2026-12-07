@@ -1,6 +1,6 @@
 <p align ="center">
 <img width="711" height="296" alt="image" src="https://github.com/user-attachments/assets/22f5df7f-55a3-4654-97c1-c3e79452efbd" />
-</p>p>
+</p>
 <p align="left">
  <a href="https://bleu-harsha.github.io">
     <img src="https://komarev.com/ghpvc/?username=bleu-harsha&label=Profile%20views&color=0e75b6&style=flat" />
