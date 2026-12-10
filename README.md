@@ -1,5 +1,5 @@
 <p align ="center">
-<img width="711" height="296" alt="image" src="https://github.com/user-attachments/assets/22f5df7f-55a3-4654-97c1-c3e79452efbd" />
+<img width="711" height="296" alt="image" src=21.jpg>
 </p>
 <p align="left">
  <a href="https://bleu-harsha.github.io">
